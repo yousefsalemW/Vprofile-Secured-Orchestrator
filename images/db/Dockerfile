@@ -3,7 +3,7 @@
 #  build context = ../../src   (the source-code repo root)
 # =========================================================
 FROM mysql:8.0.40
-LABEL maintainer="ALnaqib" \
+LABEL maintainer="Yousef Salem" \
       org.opencontainers.image.title="vprofile-db"
 
 # database name is fixed; ALL passwords come at runtime from a k8s Secret

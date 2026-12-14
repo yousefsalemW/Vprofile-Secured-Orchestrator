@@ -132,7 +132,7 @@ Vprofile-Secured-Orchestrator/
 │   └── 05-app.yaml             # app-config Secret + Deployment + NodePort (app01)
 ├── haproxy/vprofile.cfg        # frontend/backend for the HAProxy VM
 ├── docs/                       # architecture diagrams
-└── VProfile-Kubernetes-ALnaqib.pptx
+└── VProfile-Kubernetes-Yousef-Salem.pptx
 ```
 
 > `src/` (the VProfile application source) is **not committed** — `build-and-push.sh`
@@ -312,7 +312,7 @@ the **"why"** behind every step, not just the **"how."**
 
 ## Author
 
-**Yousef Salem** — DevOps Engineer · **ALnaqib** · Cairo, Egypt
+**Yousef Salem** — DevOps Engineer · Cairo, Egypt
 
 - GitHub: [@yousefsalemW](https://github.com/yousefsalemW)
 - Docker Hub: `alnaqib`

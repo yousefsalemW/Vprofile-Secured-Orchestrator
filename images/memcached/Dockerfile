@@ -3,7 +3,7 @@
 #  build context = .  (this folder)
 # =========================================================
 FROM memcached:1.6.31-alpine
-LABEL maintainer="ALnaqib" \
+LABEL maintainer="Yousef Salem" \
       org.opencontainers.image.title="vprofile-mc"
 
 EXPOSE 11211
