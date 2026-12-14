@@ -34,7 +34,7 @@ RUN set -eux; p=src/main/resources/application.properties; \
 
 # ---------- Stage 2: minimal runtime ----------
 FROM tomcat:9.0.98-jre11-temurin-jammy
-LABEL maintainer="ALnaqib" \
+LABEL maintainer="Yousef Salem" \
       org.opencontainers.image.title="vprofile-app" \
       org.opencontainers.image.source="https://github.com/yousefsalemW"
 

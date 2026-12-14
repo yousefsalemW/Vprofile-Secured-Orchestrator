@@ -3,7 +3,7 @@
 #  build context = .  (this folder)
 # =========================================================
 FROM rabbitmq:3.13.7-management-alpine
-LABEL maintainer="ALnaqib" \
+LABEL maintainer="Yousef Salem" \
       org.opencontainers.image.title="vprofile-rmq"
 
 # 5672  = AMQP (used by the app)   |   15672 = management UI
